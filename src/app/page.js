@@ -27,7 +27,6 @@ export default function Home() {
         <div className="nav-links">
           <a href="#features">Features</a>
           <a href="/commands">Commands</a>
-          <a href="/premium">Premium</a>
           <a href="/status">Status</a>
         </div>
         <a className="nav-cta" href="/dashboard">Open Dashboard <ArrowUpRight size={16} /></a>

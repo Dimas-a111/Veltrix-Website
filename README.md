@@ -27,3 +27,7 @@ This first version includes the public landing page and visual dashboard preview
 - Background: `#080612`
 - Primary purple: `#A78BFA`
 - Accent: `#6D28D9`
+
+
+## Command reference
+The `/commands` page lists the supplied Veltrix commands by category. There is no Premium page because Veltrix does not currently have a Premium feature.
